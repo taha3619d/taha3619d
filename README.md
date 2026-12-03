@@ -39,5 +39,6 @@ I use AI tools to accelerate research, understand unfamiliar technologies, brain
 
 - [LinkedIn](https://www.linkedin.com/in/md-mehedi-hossain-730537309/)
 - [GitHub](https://github.com/taha3619d)
+- [Download CV](https://github.com/taha3619d/taha3619d/blob/main/md-mehedi-hossain-cv.pdf)
 
 *Curious by nature. Practical by mindset. Always building and learning.*

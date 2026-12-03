@@ -1,7 +1,7 @@
 
 # Hi, I'm Mehedi Hossain 👋
 
-### CSE Undergraduate | AI-Native Generalist | Developer
+### CSE Undergraduate at Leading University | Python, C++ & Flutter Developer | Building AI-Powered & EdTech Products
 
 I'm a Computer Science student who enjoys building practical products, experimenting with AI, and turning ideas into working solutions.
 

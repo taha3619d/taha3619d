@@ -20,9 +20,9 @@ I enjoy working across software development, AI-assisted workflows, educational 
 
 - **[Code_Leap](https://github.com/KhadizaBingo/Code_Leap)** – Interactive programming education application using Flutter and Django.
 - **[Musicify](https://github.com/taha3619d/musicify)** – Experimental AI-assisted music creation project.
-- **[University Canteen Management](YOUR_DBMS_REPOSITORY_LINK)** – Database-focused university canteen web application.
+- **[University Canteen Management](https://github.com/taha3619d/university-canteen-management)** – Database-focused university canteen web application.
 - **[BanglishCompiler](https://github.com/KhadizaBingo/Compilerpro)** – Collaborative C++ compiler project exploring localized programming syntax.
-- **Bank Customer Churn Prediction** – Machine learning experimentation using Python.
+- **[Bank Customer Churn Prediction](https://github.com/taha3619d/bank-customer-churn-prediction)** – Machine learning experimentation using Python.
 
 
 ### 🤖 How I use AI

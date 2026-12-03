@@ -5,7 +5,7 @@
 
 I'm a Computer Science student who enjoys building practical products, experimenting with AI, and turning ideas into working solutions.
 
-I enjoy working across software development, AI-assisted workflows, educational technology, machine learning, and digital content creation.
+I enjoy working across software development, AI-assisted workflows, educational technology, machine learning.
 
 ### 🚀 What I'm working with
 
@@ -30,12 +30,10 @@ I enjoy working across software development, AI-assisted workflows, educational 
 I use AI tools to accelerate research, understand unfamiliar technologies, brainstorm ideas, assist with coding and debugging, and experiment with content creation workflows.
 
 ### 🎯 Currently interested in
-
-- AI-powered products and automation
+ - AI-powered products and automation
 - EdTech and personalized learning
 - Product development and experimentation
 - Machine learning and computer vision
-- Creative technology and digital content
 
 ### 📫 Connect with me
 

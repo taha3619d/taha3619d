@@ -1,5 +1,5 @@
 
-# Hi, I'm Mehedi Taha 👋
+# Hi, I'm Mehedi Hossain 👋
 
 ### CSE Undergraduate | AI-Native Generalist | Developer
 

@@ -39,7 +39,7 @@ I use AI tools to accelerate research, understand unfamiliar technologies, brain
 
 ### 📫 Connect with me
 
-- [LinkedIn](https://www.linkedin.com/in/mehedi-taha-730537309)
+- [LinkedIn](https://www.linkedin.com/in/md-mehedi-hossain-730537309/)
 - [GitHub](https://github.com/taha3619d)
 
 *Curious by nature. Practical by mindset. Always building and learning.*

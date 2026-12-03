@@ -27,7 +27,7 @@ I enjoy working across software development, AI-assisted workflows, educational 
 
 ### 🤖 How I use AI
 
-I use AI tools to accelerate research, understand unfamiliar technologies, brainstorm ideas, assist with coding and debugging, and experiment with content creation workflows.
+I use AI tools to accelerate research, understand unfamiliar technologies, brainstorm ideas, assist with coding and debugging, and experiment with new product ideas.
 
 ### 🎯 Currently interested in
  - AI-powered products and automation
